@@ -22,7 +22,7 @@ Kemudian buka `http://localhost:8000`.
    ```
    Sesuaikan `/var/www/watereye/` dengan konfigurasi server sebenarnya.
 3. Pastikan permission file dapat dibaca Apache.
-4. Uji melalui `https://watereye.local`.
+4. Uji melalui `https://site1.kelompok4.local`.
 
 ## Data yang perlu diverifikasi sebelum demo
 Konten berikut sengaja tidak diisi dengan angka/asumsi yang belum diberikan:
@@ -32,7 +32,7 @@ Konten berikut sengaja tidak diisi dengan angka/asumsi yang belum diberikan:
 - Status aktual UFW dan daftar rule.
 - Kode redirect HTTP (301/302) yang benar-benar dikonfigurasi.
 
-Alamat `20.0.3.179`, hostname `watereye.local`, Ubuntu 24.04 LTS, Apache2, port HTTP 80, HTTPS 443, dan nama sertifikat `watereye.crt` mengikuti informasi proyek yang diberikan.
+Alamat `192.168.56.103`, hostname `site1.kelompok4.local`, Ubuntu 24.04 LTS, Apache2, port HTTP 80, HTTPS 443, dan nama sertifikat `watereye.crt` mengikuti informasi proyek yang diberikan.
 
 ## Catatan keamanan
 Jangan unggah private key (`.key`), password, token, atau kredensial ke repository publik.

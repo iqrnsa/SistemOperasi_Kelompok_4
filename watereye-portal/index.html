@@ -37,7 +37,7 @@
     <header class="topbar">
       <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi">☰</button>
       <div class="breadcrumb">PROJECT / <b>SERVER DOCUMENTATION</b></div>
-      <div class="topbar-right"><span class="live-dot"></span><span>LOCAL SERVER PROFILE</span><span class="top-tag">watereye.local</span></div>
+      <div class="topbar-right"><span class="live-dot"></span><span>LOCAL SERVER PROFILE</span><span class="top-tag">site1.kelompok4.local</span></div>
     </header>
 
     <section class="hero section" id="overview">
@@ -59,10 +59,10 @@
             <div class="server-unit"><span class="server-led"></span><span class="server-line"></span><span class="server-line short"></span><span class="server-dots">•••</span></div>
             <div class="server-unit"><span class="server-led"></span><span class="server-line"></span><span class="server-line short"></span><span class="server-dots">•••</span></div>
           </div>
-          <div class="core-domain">watereye.local</div>
+          <div class="core-domain">site1.kelompok4.local</div>
           <div class="core-footer"><span>UBUNTU 24.04 LTS</span><span>APACHE2</span></div>
         </div>
-        <div class="float-chip chip-ip"><span class="chip-symbol">⌁</span><span><small>SERVER ADDRESS</small><b>20.0.3.179</b></span></div>
+        <div class="float-chip chip-ip"><span class="chip-symbol">⌁</span><span><small>SERVER ADDRESS</small><b>192.168.56.103</b></span></div>
         <div class="float-chip chip-ssl"><span class="chip-symbol shield">◇</span><span><small>SECURE CHANNEL</small><b>HTTPS · 443</b></span></div>
       </div>
     </section>
@@ -72,8 +72,8 @@
       <div class="metric-grid">
         <article class="metric-card"><div class="metric-top"><span>OPERATING SYSTEM</span><span class="metric-icon orange">◉</span></div><strong>Ubuntu 24.04</strong><small>LTS · Linux Server</small></article>
         <article class="metric-card"><div class="metric-top"><span>WEB SERVER</span><span class="metric-icon cyan">▤</span></div><strong>Apache2</strong><small>HTTP service</small></article>
-        <article class="metric-card"><div class="metric-top"><span>HOSTNAME</span><span class="metric-icon violet">⌘</span></div><strong>watereye.local</strong><small>Virtual Host</small></article>
-        <article class="metric-card"><div class="metric-top"><span>NETWORK MODE</span><span class="metric-icon green">⌁</span></div><strong>Bridged</strong><small>20.0.3.179</small></article>
+        <article class="metric-card"><div class="metric-top"><span>HOSTNAME</span><span class="metric-icon violet">⌘</span></div><strong>site1.kelompok4.local</strong><small>Virtual Host</small></article>
+        <article class="metric-card"><div class="metric-top"><span>NETWORK MODE</span><span class="metric-icon green">⌁</span></div><strong>Host-Only</strong><small>192.168.56.103</small></article>
       </div>
     </section>
 
@@ -84,18 +84,18 @@
         <div class="topology">
           <div class="topology-node client-node"><div class="node-icon">▣</div><b>CLIENT</b><small>Browser / laptop</small><span class="node-caption">HTTP request</span></div>
           <div class="connector"><span class="connector-label">LAN</span><div class="connector-line"><i></i></div></div>
-          <div class="topology-node network-node"><div class="node-icon">⌁</div><b>BRIDGED ADAPTER</b><small>20.0.3.179</small><span class="node-caption">Local network</span></div>
+          <div class="topology-node network-node"><div class="node-icon">⌁</div><b>HOST-ONLY ADAPTER</b><small>192.168.56.103</small><span class="node-caption">Local network</span></div>
           <div class="connector"><span class="connector-label">80 / 443</span><div class="connector-line"><i></i></div></div>
-          <div class="topology-node server-node"><div class="node-icon">▤</div><b>UBUNTU SERVER</b><small>Apache2 · watereye.local</small><span class="node-caption">Virtual Host + SSL/TLS</span></div>
+          <div class="topology-node server-node"><div class="node-icon">▤</div><b>UBUNTU SERVER</b><small>Apache2 · site1.kelompok4.local</small><span class="node-caption">Virtual Host + SSL/TLS</span></div>
         </div>
         <div class="architecture-legend"><span><i class="legend-dot dot-client"></i> Client</span><span><i class="legend-dot dot-network"></i> Network interface</span><span><i class="legend-dot dot-server"></i> Server service</span></div>
       </div>
       <div class="info-grid three">
         <article class="info-card"><span class="card-number">A / PLATFORM</span><h3>Ubuntu Server</h3><p>Sistem operasi Linux yang menjadi lingkungan utama untuk menjalankan layanan web.</p><div class="code-chip">Ubuntu 24.04 LTS</div></article>
-        <article class="info-card"><span class="card-number">B / NETWORK</span><h3>Bridged Adapter</h3><p>VM terhubung ke jaringan lokal melalui interface bridge sehingga client dapat mengakses alamat server pada jaringan yang sama.</p><div class="code-chip">20.0.3.179</div></article>
+        <article class="info-card"><span class="card-number">B / NETWORK</span><h3>Host-Only Adapter</h3><p>VM terhubung ke jaringan lokal melalui interface Host-Only (enp0s8) sehingga client dapat mengakses alamat server pada jaringan yang sama.</p><div class="code-chip">192.168.56.103</div></article>
         <article class="info-card"><span class="card-number">C / SERVICE</span><h3>Apache2</h3><p>Web server menerima request HTTP/HTTPS dan menyajikan konten berdasarkan konfigurasi Virtual Host.</p><div class="code-chip">TCP : 80 · 443</div></article>
       </div>
-      <div class="notice"><span class="notice-icon">i</span><p><b>Catatan topologi:</b> alamat 20.0.3.179 merupakan alamat server yang diinformasikan untuk proyek ini. Pastikan alamat tersebut masih aktif dan dapat dijangkau dari perangkat client saat demo.</p></div>
+      <div class="notice"><span class="notice-icon">i</span><p><b>Catatan topologi:</b> alamat 192.168.56.103 merupakan alamat server yang diinformasikan untuk proyek ini. Pastikan alamat tersebut masih aktif dan dapat dijangkau dari perangkat client saat demo.</p></div>
     </section>
 
     <section class="section content-section" id="virtualhost">
@@ -104,7 +104,7 @@
         <div class="panel flow-panel">
           <div class="panel-top"><div><span class="panel-kicker">REQUEST LIFECYCLE</span><h3>Bagaimana request diproses?</h3></div></div>
           <div class="flow-list">
-            <div class="flow-step"><span class="flow-no">01</span><div><b>Client membuka HTTP</b><small>Browser mengakses watereye.local melalui port 80.</small></div><span class="port-tag">:80</span></div>
+            <div class="flow-step"><span class="flow-no">01</span><div><b>Client membuka HTTP</b><small>Browser mengakses site1.kelompok4.local melalui port 80.</small></div><span class="port-tag">:80</span></div>
             <div class="flow-step"><span class="flow-no">02</span><div><b>Apache menerima request</b><small>Virtual Host mencocokkan nama host yang diminta.</small></div><span class="port-tag">APACHE</span></div>
             <div class="flow-step"><span class="flow-no">03</span><div><b>Redirect ke HTTPS</b><small>Request HTTP diarahkan ke skema HTTPS pada port 443.</small></div><span class="port-tag secure">301 / 302*</span></div>
             <div class="flow-step"><span class="flow-no">04</span><div><b>TLS handshake & response</b><small>Server menyajikan sertifikat lalu mengirimkan konten melalui koneksi HTTPS.</small></div><span class="port-tag secure">:443</span></div>
@@ -112,17 +112,17 @@
           <p class="footnote">*Kode redirect aktual mengikuti konfigurasi Apache yang diterapkan.</p>
         </div>
         <div class="panel config-panel">
-          <div class="panel-top"><div><span class="panel-kicker">VIRTUAL HOST PROFILE</span><h3>watereye.local</h3></div><span class="file-badge">.conf</span></div>
-          <div class="config-row"><span>ServerName</span><b>watereye.local</b></div>
+          <div class="panel-top"><div><span class="panel-kicker">VIRTUAL HOST PROFILE</span><h3>site1.kelompok4.local</h3></div><span class="file-badge">.conf</span></div>
+          <div class="config-row"><span>ServerName</span><b>site1.kelompok4.local</b></div>
           <div class="config-row"><span>HTTP Listener</span><b>*:80</b></div>
           <div class="config-row"><span>HTTPS Listener</span><b>*:443</b></div>
           <div class="config-row"><span>Document Root</span><b class="muted-value">Verifikasi pada server</b></div>
           <div class="config-row"><span>Redirect</span><b class="green-text">HTTP → HTTPS</b></div>
           <div class="config-row"><span>Web Server</span><b>Apache2</b></div>
           <div class="code-window"><div class="code-window-head"><span>APACHE · CONCEPT</span><span>● ● ●</span></div><pre><code><span class="code-purple">&lt;VirtualHost</span> *:80<span class="code-purple">&gt;</span>
-  ServerName watereye.local
+  ServerName site1.kelompok4.local
   <span class="code-comment"># Redirect sesuai konfigurasi aktif</span>
-  Redirect permanent / https://watereye.local/
+  Redirect permanent / https://site1.kelompok4.local/
 <span class="code-purple">&lt;/VirtualHost&gt;</span></code></pre></div>
           <p class="footnote">Cuplikan di atas adalah ilustrasi konfigurasi. Samakan dengan file Virtual Host aktual milik server.</p>
         </div>
@@ -172,7 +172,7 @@
           <div class="progress-track"><span id="testProgress"></span></div>
           <div class="test-items">
             <label class="test-item"><input type="checkbox"><span class="custom-check"></span><span><b>Apache aktif</b><small><code>systemctl status apache2</code></small></span><em>Service</em></label>
-            <label class="test-item"><input type="checkbox"><span class="custom-check"></span><span><b>Domain lokal terarah</b><small>watereye.local mengarah ke server yang benar.</small></span><em>DNS / hosts</em></label>
+            <label class="test-item"><input type="checkbox"><span class="custom-check"></span><span><b>Domain lokal terarah</b><small>site1.kelompok4.local mengarah ke server yang benar.</small></span><em>DNS / hosts</em></label>
             <label class="test-item"><input type="checkbox"><span class="custom-check"></span><span><b>HTTP redirect bekerja</b><small>Akses port 80 diarahkan ke HTTPS.</small></span><em>HTTP</em></label>
             <label class="test-item"><input type="checkbox"><span class="custom-check"></span><span><b>HTTPS dapat diakses</b><small>Website merespons melalui port 443.</small></span><em>HTTPS</em></label>
             <label class="test-item"><input type="checkbox"><span class="custom-check"></span><span><b>Sertifikat terpasang</b><small>Periksa identitas dan masa berlaku watereye.crt.</small></span><em>TLS</em></label>
@@ -185,8 +185,8 @@
           <div class="command"><span>Virtual Host</span><code>sudo apache2ctl -S</code><button data-copy="sudo apache2ctl -S" aria-label="Salin perintah">⧉</button></div>
           <div class="command"><span>Config syntax</span><code>sudo apache2ctl configtest</code><button data-copy="sudo apache2ctl configtest" aria-label="Salin perintah">⧉</button></div>
           <div class="command"><span>Firewall status</span><code>sudo ufw status verbose</code><button data-copy="sudo ufw status verbose" aria-label="Salin perintah">⧉</button></div>
-          <div class="command"><span>HTTP response</span><code>curl -I http://watereye.local</code><button data-copy="curl -I http://watereye.local" aria-label="Salin perintah">⧉</button></div>
-          <div class="command"><span>HTTPS response</span><code>curl -k -I https://watereye.local</code><button data-copy="curl -k -I https://watereye.local" aria-label="Salin perintah">⧉</button></div>
+          <div class="command"><span>HTTP response</span><code>curl -I http://site1.kelompok4.local</code><button data-copy="curl -I http://site1.kelompok4.local" aria-label="Salin perintah">⧉</button></div>
+          <div class="command"><span>HTTPS response</span><code>curl -k -I https://site1.kelompok4.local</code><button data-copy="curl -k -I https://site1.kelompok4.local" aria-label="Salin perintah">⧉</button></div>
           <p class="footnote">Perintah dijalankan pada server, kecuali pengujian URL yang juga dapat dilakukan dari client. Opsi <code>-k</code> hanya untuk pengujian sertifikat self-signed.</p>
         </div>
       </div>
